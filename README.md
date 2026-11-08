@@ -81,3 +81,11 @@ Includes `go-migrate` built with all drivers except `snowflake`, which panics on
 | Package | Version | nix-package |
 | ------- | ------- | ----------- |
 | sqlc    | v1.30.0 | sqlc        |
+
+# Rust
+
+| Package | Version | nix-packages                                                    |
+| ------- | ------- | --------------------------------------------------------------- |
+| rust    | 1.99.1  | rustc, cargo, clippy, rustfmt, rust-analyzer                    |
+
+Also includes `cargo-watch`, `pkg-config` and `openssl` (needed by many crates), and sets `RUST_SRC_PATH` so `rust-analyzer` finds the standard library. `~/.cargo/bin` is added to `PATH` for `cargo install`ed tools.
