@@ -14,7 +14,7 @@
 		in
 		{
 			overlays.default = final: prev: rec {
-        nodejs = final.nodejs_24;
+        nodejs = final.nodejs_26;
       };
 
 			devShells = forEachSupportedSystem ({ pkgs }: {
