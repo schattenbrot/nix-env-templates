@@ -82,6 +82,12 @@ Includes `go-migrate` built with all drivers except `snowflake`, which panics on
 | ------- | ------- | ----------- |
 | sqlc    | v1.30.0 | sqlc        |
 
+# Kamal
+
+| Package | Version | nix-package |
+| ------- | ------- | ----------- |
+| kamal   | 2.10.1  | kamal       |
+
 # Rust
 
 | Package | Version | nix-packages                                                    |

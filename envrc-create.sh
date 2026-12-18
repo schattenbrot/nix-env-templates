@@ -6,7 +6,7 @@ ENVRC=".envrc"
 FLAKE="github:schattenbrot/nix-env-templates"
 
 # Display order of the environments.
-NAMES=("Node" "Go" "Rust" "GNU Make" "Android" "Beekeeper" "Go Migrate" "sqlc")
+NAMES=("Node" "Go" "Rust" "GNU Make" "Android" "Beekeeper" "Go Migrate" "sqlc" "Kamal")
 
 declare -A PACKAGES=(
   ["Node"]="node"
@@ -17,6 +17,7 @@ declare -A PACKAGES=(
   ["Beekeeper"]="beekeeper/5.5.7"
   ["Go Migrate"]="go-migrate/4.19.1"
   ["sqlc"]="sqlc/v1.30.0"
+  ["Kamal"]="kamal"
 )
 
 # Environments with selectable versions. First entry is the default (latest).
